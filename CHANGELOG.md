@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0 — 2026-11-17
+- New: theme **Proton** — dark violet-grey with a violet accent, and the app logo in the violet fade of the Proton apps (menu bar, start page, Dock / taskbar).
+- New: layout **Proton** — one calm frame: menu, tool bar, rail and side panels share the frame color without lines, the panels sit on the left, the work area is a rounded sheet inside the frame; roomy, no status bar. Works with every theme.
+
 ## 0.1.0 — 2026-11-16
 **First version** — Mail Studio, the e-mail program of the Studio family (Pre-Alpha).
 - IMAP / SMTP accounts with presets for iCloud, Gmail, Outlook, Yahoo, GMX, WEB.DE, Telekom, Posteo, mailbox.org, AOL,

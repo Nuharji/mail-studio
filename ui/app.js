@@ -35,7 +35,7 @@ function errText(e) {
 }
 
 /* ================= Settings and state ================= */
-const THEMES = ['dark', 'light', 'github', 'github-dark', 'cli', 'cli-amber', 'cli-cyan', 'cli-magenta', 'cli-white', 'midnight', 'dusk', 'graphite', 'contrast', 'sand', 'rose'];
+const THEMES = ['dark', 'light', 'github', 'github-dark', 'cli', 'cli-amber', 'cli-cyan', 'cli-magenta', 'cli-white', 'midnight', 'dusk', 'graphite', 'contrast', 'sand', 'rose', 'proton'];
 const DEF = {keys: {}, autoHide: false, lang: 'auto', theme: 'dark', interval: 5, markRead: 'open', images: 'ask', trusted: [], listW: 400,
   account: '', folder: 'INBOX', pageSize: 100};
 let settings = {...DEF}, booted = false;
@@ -861,7 +861,7 @@ const A = {
   }
 };
 const THEME_ACTS = {themeDark: 'dark', themeLight: 'light', themeGithub: 'github', themeGithubDark: 'github-dark', themeCli: 'cli', themeCliAmber: 'cli-amber', themeCliCyan: 'cli-cyan',
-  themeCliMagenta: 'cli-magenta', themeCliWhite: 'cli-white', themeMidnight: 'midnight', themeDusk: 'dusk', themeGraphite: 'graphite', themeContrast: 'contrast', themeSand: 'sand', themeRose: 'rose'};
+  themeCliMagenta: 'cli-magenta', themeCliWhite: 'cli-white', themeMidnight: 'midnight', themeDusk: 'dusk', themeGraphite: 'graphite', themeContrast: 'contrast', themeSand: 'sand', themeRose: 'rose', themeProton: 'proton'};
 for (const [k, v] of Object.entries(THEME_ACTS)) A[k] = () => setTheme(v);
 // Menu items: [action, shortcut, checked(), fixed, extraKeys]; '-' is a separator, '#key' a section label (as in every Studio app).
 const MENUS = [
